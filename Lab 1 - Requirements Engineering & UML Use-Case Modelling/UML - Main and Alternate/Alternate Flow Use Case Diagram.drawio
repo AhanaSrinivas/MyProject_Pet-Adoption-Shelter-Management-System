@@ -1,0 +1,64 @@
+<mxfile host="Electron" agent="Mozilla/5.0">
+  <diagram id="alternate-flow-uc03" name="Alternate Flow - UC-03">
+    <mxGraphModel dx="1066" dy="1222" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1169" pageHeight="827" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="system" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeWidth=2;fillColor=#ffffff;strokeColor=#333333;fontStyle=1;fontSize=18;verticalAlign=top;spacingTop=12;" value="Pet Adoption &amp; Shelter Management System" vertex="1">
+          <mxGeometry height="520" width="700" x="260" y="80" as="geometry" />
+        </mxCell>
+        <mxCell id="applicant" parent="1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;fontSize=14;" value="Adoption Applicant" vertex="1">
+          <mxGeometry height="120" width="100" x="65" y="270" as="geometry" />
+        </mxCell>
+        <mxCell id="staff" parent="1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;fontSize=14;" value="Shelter Staff" vertex="1">
+          <mxGeometry height="120" width="100" x="1000" y="270" as="geometry" />
+        </mxCell>
+        <mxCell id="uc03" parent="1" style="ellipse;whiteSpace=wrap;html=1;strokeWidth=2;fontSize=15;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="&lt;b&gt;Submit Adoption Application&lt;/b&gt;" vertex="1">
+          <mxGeometry height="120" width="300" x="320" y="160" as="geometry" />
+        </mxCell>
+        <mxCell id="uc04" parent="1" style="ellipse;whiteSpace=wrap;html=1;strokeWidth=2;fontSize=14;fillColor=#d5e8d4;strokeColor=#82b366;" value="&lt;br&gt;&lt;b&gt;Complete Adopter Screening&lt;br&gt;Questionnaire&lt;/b&gt;" vertex="1">
+          <mxGeometry height="120" width="220" x="690" y="160" as="geometry" />
+        </mxCell>
+        <mxCell id="uc07" parent="1" style="ellipse;whiteSpace=wrap;html=1;strokeWidth=2;fontSize=14;fillColor=#fff2cc;strokeColor=#d6b656;" value="&lt;b&gt;Select Different Animal&lt;/b&gt;" vertex="1">
+          <mxGeometry height="105" width="230" x="360" y="405" as="geometry" />
+        </mxCell>
+        <mxCell id="condition" parent="1" style="shape=note;whiteSpace=wrap;html=1;strokeWidth=1.5;fontSize=12;fillColor=#fff2cc;strokeColor=#d6b656;" value="&lt;b&gt;Condition:&lt;/b&gt;&lt;br&gt;&lt;font style=&quot;font-size: 18px;&quot;&gt;Applicant chooses another animal instead of continuing with the currently selected animal.&lt;/font&gt;" vertex="1">
+          <mxGeometry height="120" width="280" x="670" y="397.5" as="geometry" />
+        </mxCell>
+        <mxCell id="assoc1" edge="1" parent="1" source="applicant" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=none;strokeWidth=1.5;" target="uc03">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="210.06" y="330.06" />
+              <mxPoint x="210.06" y="219.94" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="assoc2" edge="1" parent="1" source="applicant" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=none;strokeWidth=1.5;" target="uc07">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="210.06" y="330.06" />
+              <mxPoint x="210.06" y="457.47" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="include" edge="1" parent="1" source="uc03" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;dashed=1;dashPattern=8 8;endArrow=open;endFill=0;strokeWidth=1.5;fontStyle=1;fontSize=13;labelBackgroundColor=#ffffff;" target="uc04" value="«include»">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="extend" edge="1" parent="1" source="uc07" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;dashed=1;dashPattern=8 8;endArrow=open;endFill=0;strokeWidth=1.5;fontStyle=1;fontSize=13;labelBackgroundColor=#ffffff;" target="uc03" value="«extend» [Applicant chooses a different animal]">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="470.06" y="380" />
+              <mxPoint x="470.06" y="380" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="noteEdge" edge="1" parent="1" source="uc07" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;dashed=1;dashPattern=4 4;endArrow=none;strokeWidth=1;" target="condition">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="legend" parent="1" style="rounded=1;whiteSpace=wrap;html=1;strokeWidth=1;fillColor=#f5f5f5;strokeColor=#999999;fontSize=12;" value="Alternate Flow: A conditional variation from the main adoption-application flow." vertex="1">
+          <mxGeometry height="35" width="560" x="305" y="540" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

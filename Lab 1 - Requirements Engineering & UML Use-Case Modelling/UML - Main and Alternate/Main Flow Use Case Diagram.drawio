@@ -1,0 +1,61 @@
+<mxfile host="Electron" agent="Mozilla/5.0">
+  <diagram id="pet-adoption-main" name="Pet Adoption UML Use-Case Diagram">
+    <mxGraphModel dx="1220" dy="1030" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="title" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;fontStyle=1;fontSize=22;fontColor=#d9e6f2;" value="&lt;span style=&quot;color: light-dark(rgb(0, 0, 0), rgb(204, 0, 102));&quot;&gt;Pet Adoption &amp;amp; Shelter Management System – UML Use-Case Diagram&lt;/span&gt;" vertex="1">
+          <mxGeometry height="35" width="757" x="35" y="20" as="geometry" />
+        </mxCell>
+        <mxCell id="subtitle" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;fontStyle=2;fontSize=11;fontColor=#aab7c4;" value="&lt;span style=&quot;color: light-dark(rgb(0, 0, 0), rgb(102, 0, 204));&quot;&gt;PES University | Problem Statement #57 | Student: Ahana Srinivas (PES1UG24CS910)&lt;/span&gt;" vertex="1">
+          <mxGeometry height="25" width="757" x="35" y="55" as="geometry" />
+        </mxCell>
+        <mxCell id="system" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeWidth=2;fillColor=#171b20;strokeColor=#c5d2df;fontStyle=1;fontSize=16;fontColor=#a9d0ff;verticalAlign=top;spacingTop=16;" value="Pet Adoption &amp; Shelter Management System" vertex="1">
+          <mxGeometry height="670" width="470" x="183" y="98" as="geometry" />
+        </mxCell>
+        <mxCell id="applicant" parent="1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;fontSize=13;fontColor=#d9e6f2;" value="&lt;span style=&quot;color: light-dark(rgb(0, 0, 0), rgb(204, 0, 204));&quot;&gt;Adoption Applicant&lt;/span&gt;" vertex="1">
+          <mxGeometry height="125" width="105" x="48" y="364" as="geometry" />
+        </mxCell>
+        <mxCell id="staff" parent="1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;fontSize=13;fontColor=#d9e6f2;" value="&lt;span style=&quot;color: light-dark(rgb(0, 0, 0), rgb(255, 0, 128));&quot;&gt;Shelter &lt;/span&gt;&lt;span style=&quot;color: light-dark(rgb(0, 0, 0), rgb(255, 0, 128));&quot;&gt;Staff&lt;/span&gt;" vertex="1">
+          <mxGeometry height="125" width="105" x="668" y="364" as="geometry" />
+        </mxCell>
+        <mxCell id="view" parent="1" style="ellipse;whiteSpace=wrap;html=1;strokeWidth=1.8;fontSize=17;fontColor=#e8f0f8;fillColor=#202b3a;strokeColor=#8eb6df;" value="View / Search Available Pets" vertex="1">
+          <mxGeometry height="78" width="240" x="283" y="159" as="geometry" />
+        </mxCell>
+        <mxCell id="request" parent="1" style="ellipse;whiteSpace=wrap;html=1;strokeWidth=1.8;fontSize=17;fontColor=#e8f0f8;fillColor=#202b3a;strokeColor=#8eb6df;" value="Request Additional&lt;br&gt;Information" vertex="1">
+          <mxGeometry height="82" width="280" x="268" y="279" as="geometry" />
+        </mxCell>
+        <mxCell id="review" parent="1" style="ellipse;whiteSpace=wrap;html=1;strokeWidth=1.8;fontSize=17;fontColor=#e8f0f8;fillColor=#202b3a;strokeColor=#8eb6df;" value="Review Adoption&lt;br&gt;Application" vertex="1">
+          <mxGeometry height="88" width="240" x="288" y="389" as="geometry" />
+        </mxCell>
+        <mxCell id="submit" parent="1" style="ellipse;whiteSpace=wrap;html=1;strokeWidth=1.8;fontSize=17;fontColor=#e8f0f8;fillColor=#202b3a;strokeColor=#8eb6df;" value="Submit Adoption&lt;br&gt;Application" vertex="1">
+          <mxGeometry height="88" width="240" x="288" y="519" as="geometry" />
+        </mxCell>
+        <mxCell id="screen" parent="1" style="ellipse;whiteSpace=wrap;html=1;strokeWidth=1.8;fontSize=17;fontColor=#e8f0f8;fillColor=#202b3a;strokeColor=#8eb6df;" value="Complete Screening&lt;br&gt;Questionnaire" vertex="1">
+          <mxGeometry height="88" width="240" x="288" y="659" as="geometry" />
+        </mxCell>
+        <mxCell id="a_view" edge="1" parent="1" source="applicant" style="edgeStyle=none;html=1;endArrow=none;strokeWidth=1.4;strokeColor=#d5dce3;" target="view">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="a_submit" edge="1" parent="1" source="applicant" style="edgeStyle=none;html=1;endArrow=none;strokeWidth=1.4;strokeColor=#d5dce3;" target="submit">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="a_screen" edge="1" parent="1" source="applicant" style="edgeStyle=none;html=1;endArrow=none;strokeWidth=1.4;strokeColor=#d5dce3;" target="screen">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="s_request" edge="1" parent="1" source="staff" style="edgeStyle=none;html=1;endArrow=none;strokeWidth=1.4;strokeColor=#d5dce3;" target="request">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="s_review" edge="1" parent="1" source="staff" style="edgeStyle=none;html=1;endArrow=none;strokeWidth=1.4;strokeColor=#d5dce3;" target="review">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="include" edge="1" parent="1" source="submit" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;dashed=1;dashPattern=8 8;endArrow=open;endFill=0;strokeWidth=1.5;strokeColor=#e09b38;fontStyle=1;fontSize=12;fontColor=#e09b38;labelBackgroundColor=#171b20;" target="screen" value="«include»">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="extend" edge="1" parent="1" source="request" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;dashed=1;dashPattern=8 8;endArrow=open;endFill=0;strokeWidth=1.5;strokeColor=#c27ce8;fontStyle=1;fontSize=12;fontColor=#c27ce8;labelBackgroundColor=#171b20;" target="review" value="«extend»">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
