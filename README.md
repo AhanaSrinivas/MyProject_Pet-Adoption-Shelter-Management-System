@@ -14,6 +14,7 @@ A Software Engineering lab project for **Problem Statement #57**, documenting th
 - 📋 **Requirements Engineering:** Functional and non-functional requirements, acceptance criteria, UML use-case modelling, use-case flows, and an RTM.
 - 🔄 **Agile Planning & Sprint Simulation:** Jira-style Epics, User Stories, Tasks, Subtasks, Kanban workflow, Scrum Sprint 1, and bug tracking.
 - 🧩 **Architectural Design:** A UML Component Diagram using **Microservices Architecture**, with components, ports, provided/required interfaces, dependencies, and service interactions.
+- 📘 **Formal Software Engineering Documents:** Software Requirements Specification (SRS), Software Architecture and Design Specification (SAD), Software Test Plan (STP), and Software Test Cases and Traceability Catalogue.
 - 📄 **Complete Lab Deliverables:** Each lab folder contains the corresponding diagrams, documents, supporting files, and a dedicated README.
 
 ---
@@ -98,6 +99,15 @@ The component model includes portals, domain services, Identity & Access, Order 
 
 ➡️ **[Open Lab 3 README](<Lab 3 - Component Modelling & Architectural Pattern Selection/README.md>)**
 
+### 📘 Formal Software Engineering Documents
+
+The repository also includes the project-level documents that consolidate the requirements, architecture, testing strategy, and traceability:
+
+- **[Software Requirements Specification (SRS)](<Software Requirements Specification (SRS).pdf>)** — Defines the system scope, stakeholders, functional requirements, non-functional requirements, and acceptance criteria.
+- **[Software Architecture and Design Specification (SAD)](<Software Architecture and Design Specification(SAD).pdf>)** — Documents the system architecture, component design, interfaces, and architectural decisions.
+- **[Software Test Plan (STP)](<Software Test Plan (STP).pdf>)** — Describes the testing approach, scope, objectives, resources, and planned test activities.
+- **[Software Test Cases and Traceability Catalogue](<Software Test Cases and Traceability Catalogue.pdf>)** — Lists the test cases and maps them to the corresponding requirements.
+
 ---
 
 ## 🖼️ Project Architecture Preview
@@ -111,16 +121,20 @@ The architecture separates major system responsibilities into independently depl
 ## 🗂️ Repository Structure
 
 ```text
-Github Format/
+MyProject_Pet-Adoption-Shelter-Management-System/
 │
 ├── README.md
 │
 ├── 57_SE_Lab1_SE_Problem_Statements.pdf
+├── Requirements Traceability Matrix (RTM).md
+├── Software Requirements Specification (SRS).pdf
+├── Software Architecture and Design Specification(SAD).pdf
+├── Software Test Plan (STP).pdf
+├── Software Test Cases and Traceability Catalogue.pdf
 │
 ├── Lab 1 - Requirements Engineering & UML Use-Case Modelling/
 │   ├── README.md
 │   ├── Pet Adoption Shelter Management System.pdf
-│   ├── RTM.md
 │   │
 │   ├── Requirements/
 │   │   └── Requirements_Table.xlsx
@@ -141,16 +155,12 @@ Github Format/
 │   ├── kanban_Ahana Srinivas Sivaram_PES1UG24CS910.pdf
 │   ├── scrum_Ahana Srinivas Sivaram_PES1UG24CS910.pdf
 │   ├── bug tracking_Ahana Srinivas Sivaram_PES1UG24CS910.pdf
-│   └── images/
-│       ├── kanban_final_board.png
-│       ├── scrum_sprint_backlog.png
-│       └── bug_tracking_backlog.png
 │
 └── Lab 3 - Component Modelling & Architectural Pattern Selection/
     ├── README.md
     ├── Component Diagram.png
     ├── Lab3_Written Justification.pdf
-    └── Lab_3_Architecture_Student_handout.pdf
+    └── Lab3_Component_Diagram_BW.drawio
 ```
 
 ---
@@ -159,9 +169,10 @@ Github Format/
 
 | Lab | Main Focus | Key Deliverables |
 |---|---|---|
-| **Lab 1** | Requirements & Use Cases | Requirements Table, RTM, Use-Case Diagrams, Use-Case Flows |
+| **Lab 1** | Requirements & Use Cases | Requirements Table, Requirements Traceability Matrix (RTM), Use-Case Diagrams, Use-Case Flows |
 | **Lab 2** | Agile & Jira Simulation | Kanban, Scrum, User Stories, Tasks, Subtasks, Bug Tracking |
 | **Lab 3** | Architecture & Components | Component Diagram, Written Justification |
+| **Project Documents** | Requirements, Architecture & Testing | SRS, SAD, STP, Test Cases and Traceability Catalogue |
 
 ---
 
@@ -172,5 +183,6 @@ If you want to understand the project from the beginning, follow the labs in ord
 1. **Lab 1** — Understand the problem, requirements, actors, use cases, and traceability.
 2. **Lab 2** — See how those requirements were converted into an Agile backlog and sprint workflow.
 3. **Lab 3** — See how the requirements and workflows informed the final component-level architecture.
+4. **Formal Software Engineering Documents** — Review the consolidated requirements, architecture, test plan, and test-case traceability documents.
 
 Each Lab README provides the detailed explanation and links to the corresponding submission artifacts.

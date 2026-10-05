@@ -134,7 +134,7 @@ Documents the system/database failure scenario that may occur while saving an ad
 
 ## 🔗 Requirements Traceability Matrix
 
-[`RTM.md`](RTM.md) provides traceability from the defined requirements through the functional/design and verification structure.
+[`Requirements Traceability Matrix (RTM).md`](<../Requirements Traceability Matrix (RTM).md>) provides traceability from the defined requirements through the functional/design and verification structure.
 
 The RTM covers:
 
@@ -158,7 +158,7 @@ This provides a structured link between requirements and later Software Engineer
 | File / Folder | Purpose |
 |---|---|
 | `Requirements/Requirements_Table.xlsx` | Complete requirements table |
-| `RTM.md` | Requirements Traceability Matrix |
+| `../Requirements Traceability Matrix (RTM).md` | Requirements Traceability Matrix |
 | `UML - Main and Alternate/` | Main and alternate UML use-case diagrams and editable draw.io files |
 | `Use Case Flow/Main Flow.docx` | Main use-case flow |
 | `Use Case Flow/Alternate Flow.docx` | Alternate use-case flow |
@@ -175,7 +175,6 @@ Lab 1 - Requirements Engineering & UML Use-Case Modelling/
 │
 ├── README.md
 ├── Pet Adoption Shelter Management System.pdf
-├── RTM.md
 │
 ├── Requirements/
 │   └── Requirements_Table.xlsx
