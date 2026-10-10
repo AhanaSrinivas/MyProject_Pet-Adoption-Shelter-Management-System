@@ -1,188 +1,113 @@
-# Pet Adoption & Shelter Management System
+# Software Engineering Lab Portfolio
 
-A Software Engineering lab project for **Problem Statement #57**, documenting the analysis, requirements, Agile planning, and architectural design of a Pet Adoption & Shelter Management System.
+A collection of Software Engineering lab submissions and project documents by **Ahana Srinivas Sivaram**.
 
-**Student:** Ahana Srinivas Sivaram  
 **SRN:** PES1UG24CS910  
 **Section:** H  
-**Problem Statement:** #57 – Pet Adoption & Shelter Management System
+**Course:** Software Engineering  
+
+This repository contains Labs 1–3 for **Problem Statement #57 — Pet Adoption & Shelter Management System**, the associated project-level specifications and testing documents, and Lab 4's separate **VibeCoding Match-3 game** assignment.
 
 ---
 
-## 🌟 Highlights
+## Repository Highlights
 
-- 📋 **Requirements Engineering:** Functional and non-functional requirements, acceptance criteria, UML use-case modelling, use-case flows, and an RTM.
-- 🔄 **Agile Planning & Sprint Simulation:** Jira-style Epics, User Stories, Tasks, Subtasks, Kanban workflow, Scrum Sprint 1, and bug tracking.
-- 🧩 **Architectural Design:** A UML Component Diagram using **Microservices Architecture**, with components, ports, provided/required interfaces, dependencies, and service interactions.
-- 📘 **Formal Software Engineering Documents:** Software Requirements Specification (SRS), Software Architecture and Design Specification (SAD), Software Test Plan (STP), and Software Test Cases and Traceability Catalogue.
-- 📄 **Complete Lab Deliverables:** Each lab folder contains the corresponding diagrams, documents, supporting files, and a dedicated README.
+- **Lab 1 — Requirements Engineering:** Requirements, use cases, use-case flows, and traceability.
+- **Lab 2 — Agile Planning:** User stories, Scrum, Kanban, tasks, subtasks, and bug tracking.
+- **Lab 3 — Architecture:** Microservices architecture, UML component diagram, and written justification.
+- **Project specifications and testing:** SRS/RTM, Software Architecture and Design Specification (SAD), Software Test Plan (STP), and a test-case/traceability catalogue.
+- **Lab 4 — VibeCoding:** Original and modified Match-3 game source code, before/after recordings, the lab handout/chat-history export PDF, and run instructions.
 
----
+## Project 1: Pet Adoption & Shelter Management System
 
-## ℹ️ Overview
+### Problem Statement #57
 
-The **Pet Adoption & Shelter Management System** is an animal shelter management portal designed to support the adoption process and related shelter operations.
+The system is intended to support animal shelter and adoption workflows, including:
 
-The system covers the management of rescue medical intake and vaccination information, pet availability, adoption applications, adopter screening, application review, and foster-home placement timelines. The primary stakeholders are **Adoption Applicant** and **Shelter Staff**.
-
-This repository documents the project progressively across three Software Engineering labs:
-
-**Requirements → Agile Planning → Architecture**
-
-The repository is primarily an academic Software Engineering documentation and modelling submission. It does not contain a runnable application implementation.
-
----
-
-## 🎯 Problem Statement
-
-### Problem Statement #57 — Pet Adoption & Shelter Management System
-
-The problem statement describes an animal shelter management portal that tracks:
-
-- Rescue medical intake histories
-- Prospective adopter screening questionnaires
+- Rescue medical intake and vaccination records
+- Pet availability and multi-attribute search
+- Adoption applications and adopter screening
+- Application review and decisions
 - Foster-home placement timelines
-- Pet availability for adoption
-- Adoption applications and their review
 
-The target actors are:
+The primary actors are **Adoption Applicant** and **Shelter Staff**. The initial problem-statement requirements include five functional requirements (FR-001–FR-005) and two non-functional requirements (NFR-001–NFR-002). One key performance target is pet search under **200 ms** for the specified multi-attribute filters.
 
-- **Adoption Applicant**
-- **Shelter Staff**
+### Labs 1–3
 
-The Lab 1 problem statement specifies **5 Functional Requirements (FR-001 to FR-005)** and **2 Non-Functional Requirements (NFR-001 and NFR-002)**.
+#### [Lab 1 — Requirements Engineering & UML Use-Case Modelling](<Lab 1 - Requirements Engineering & UML Use-Case Modelling/README.md>)
+Defines and organizes the requirements and actors, models use cases and their relationships, documents main/alternate/exception flows, and provides a requirements traceability matrix.
 
-A key performance requirement is that multi-attribute pet search should support filtering by **Species, Age, Breed, and Good with Kids**, with a target response time of **less than 200 ms** under the specified conditions.
+#### [Lab 2 — Agile Backlog Creation & Sprint Simulation in Jira](<Lab 2 - Agile Backlog Creation & Sprint Simulation in Jira/README.md>)
+Documents the epics, user stories, tasks/subtasks, Kanban workflow, Scrum Sprint 1, and bug tracking.
 
----
+#### [Lab 3 — Component Modelling & Architectural Pattern Selection](<Lab 3 - Component Modelling & Architectural Pattern Selection/README.md>)
+Presents the selected **Microservices Architecture**, component model, service interactions, and written architecture justification.
 
-## 🧭 Project Progression
+### Project-level documents
 
-### Lab 1 — Requirements Engineering & UML Use-Case Modelling
+| Document | Purpose |
+|---|---|
+| [Software Requirements Specification (SRS) and RTM](<Software Requirements Specification (SRS)_RTM.pdf>) | System scope, requirements, and traceability information. |
+| [Software Architecture and Design Specification (SAD)](<Software Architecture and Design Specification(SAD).pdf>) | Architecture, component design, interfaces, sequence diagrams, and security architecture. |
+| [Software Test Plan (STP)](<Software Test Plan (STP).pdf>) | Test scope, strategy, environment, responsibilities, and security validation approach. |
+| [Software Test Cases and Traceability Catalogue](<Software Test Cases and Traceability Catalogue.pdf>) | Functional, non-functional, and security test cases with requirement traceability. |
+| [Lab 1 Problem Statements](<57_SE_Lab1_SE_Problem_Statements.pdf>) | Original problem-statement reference. |
 
-The first stage establishes what the system must do.
+### Architecture preview
 
-It includes:
+![Pet Adoption & Shelter Management System component diagram](<Lab 3 - Component Modelling & Architectural Pattern Selection/Component Diagram.png>)
 
-- Functional and non-functional requirements
-- Priorities, acceptance criteria, and rationale
-- Actors and use cases
-- `«include»` and `«extend»` relationships
-- Main, alternate, and exception use-case flows
-- Requirements Traceability Matrix (RTM)
+## Project 2: Lab 4 — VibeCoding Match-3 Game
 
-➡️ **[Open Lab 1 README](<Lab 1 - Requirements Engineering & UML Use-Case Modelling/README.md>)**
+Lab 4 is a separate coding assignment based on the **57_match_three_gem** repository. The original and modified source trees are retained for comparison. The modified version includes the implemented gameplay fixes/features documented in its README; run and verify it locally rather than assuming graphical behavior is tested on every machine.
 
-### Lab 2 — Agile Backlog Creation & Sprint Simulation in Jira
+➡️ **[Open the Lab 4 README](<Lab 4 - VibeCoding/README.md>)** for setup, controls, tasks/features, video links, and deliverables.
 
-The second stage converts the requirements into an Agile planning structure.
+Lab 4 files include:
 
-It includes:
+- [Prompt Chat History](<Lab 4 - VibeCoding/Prompt Chat History.pdf>) — lab handout and exported conversation/chat-history record.
+- [`before.mp4`](<Lab 4 - VibeCoding/before.mp4>) — before-change recording.
+- [`after.mp4`](<Lab 4 - VibeCoding/after.mp4>) — after-change recording.
+- [`ORIGINAL_57_match_three_gem/`](<Lab 4 - VibeCoding/ORIGINAL_57_match_three_gem/README.md>) — original source snapshot.
+- [`MODIFIED_57_match_three_gem/`](<Lab 4 - VibeCoding/MODIFIED_57_match_three_gem/README.md>) — updated source snapshot.
 
-- 7 requirement-level Epics
-- 9 User Stories
-- 7 implementation Tasks
-- 7 Subtasks
-- Kanban workflow
-- Scrum Sprint 1 planning and execution
-- 7 reported bugs with requirement traceability
-
-➡️ **[Open Lab 2 README](<Lab 2 - Agile Backlog Creation & Sprint Simulation in Jira/README.md>)**
-
-### Lab 3 — Component Modelling & Architectural Pattern Selection
-
-The third stage converts the system requirements into an architectural design.
-
-The selected architecture is **Microservices Architecture**.
-
-The component model includes portals, domain services, Identity & Access, Order Manager, Payment Service, ports, provided/required interfaces, REST/HTTPS communication, and a grouped domain-microservices subsystem.
-
-➡️ **[Open Lab 3 README](<Lab 3 - Component Modelling & Architectural Pattern Selection/README.md>)**
-
-### 📘 Formal Software Engineering Documents
-
-The repository also includes the project-level documents that consolidate the requirements, architecture, testing strategy, and traceability:
-
-- **[Software Requirements Specification (SRS)](<Software Requirements Specification (SRS).pdf>)** — Defines the system scope, stakeholders, functional requirements, non-functional requirements, and acceptance criteria.
-- **[Software Architecture and Design Specification (SAD)](<Software Architecture and Design Specification(SAD).pdf>)** — Documents the system architecture, component design, interfaces, and architectural decisions.
-- **[Software Test Plan (STP)](<Software Test Plan (STP).pdf>)** — Describes the testing approach, scope, objectives, resources, and planned test activities.
-- **[Software Test Cases and Traceability Catalogue](<Software Test Cases and Traceability Catalogue.pdf>)** — Lists the test cases and maps them to the corresponding requirements.
-
----
-
-## 🖼️ Project Architecture Preview
-
-![Pet Adoption & Shelter Management System – Microservices Architecture](<Lab 3 - Component Modelling & Architectural Pattern Selection/Component Diagram.png>)
-
-The architecture separates major system responsibilities into independently deployable services. Service communication is represented through REST/HTTPS APIs using UML provided-interface and required-interface notation.
-
----
-
-## 🗂️ Repository Structure
+## Repository Structure
 
 ```text
-MyProject_Pet-Adoption-Shelter-Management-System/
-│
+Github Format/
 ├── README.md
-│
 ├── 57_SE_Lab1_SE_Problem_Statements.pdf
-├── Requirements Traceability Matrix (RTM).md
-├── Software Requirements Specification (SRS).pdf
+├── Software Requirements Specification (SRS)_RTM.pdf
 ├── Software Architecture and Design Specification(SAD).pdf
 ├── Software Test Plan (STP).pdf
 ├── Software Test Cases and Traceability Catalogue.pdf
-│
 ├── Lab 1 - Requirements Engineering & UML Use-Case Modelling/
 │   ├── README.md
-│   ├── Pet Adoption Shelter Management System.pdf
-│   │
 │   ├── Requirements/
-│   │   └── Requirements_Table.xlsx
-│   │
 │   ├── UML - Main and Alternate/
-│   │   ├── Main Flow Use Case Diagram.drawio
-│   │   ├── Main Flow Use Case Diagram.png
-│   │   ├── Alternate Flow Use Case Diagram.drawio
-│   │   └── Alternate Flow Use Case Diagram.png
-│   │
 │   └── Use Case Flow/
-│       ├── Main Flow.docx
-│       ├── Alternate Flow.docx
-│       └── Exception Flow.docx
-│
 ├── Lab 2 - Agile Backlog Creation & Sprint Simulation in Jira/
+│   └── README.md and Scrum/Kanban/bug-tracking PDFs
+├── Lab 3 - Component Modelling & Architectural Pattern Selection/
 │   ├── README.md
-│   ├── kanban_Ahana Srinivas Sivaram_PES1UG24CS910.pdf
-│   ├── scrum_Ahana Srinivas Sivaram_PES1UG24CS910.pdf
-│   ├── bug tracking_Ahana Srinivas Sivaram_PES1UG24CS910.pdf
-│
-└── Lab 3 - Component Modelling & Architectural Pattern Selection/
+│   ├── Component Diagram.png
+│   ├── Lab3_Written Justification.pdf
+│   └── Lab3_Component_Diagram_BW.drawio
+└── Lab 4 - VibeCoding/
     ├── README.md
-    ├── Component Diagram.png
-    ├── Lab3_Written Justification.pdf
-    └── Lab3_Component_Diagram_BW.drawio
+    ├── Prompt chat history.pdf
+    ├── before.mp4
+    ├── after.mp4
+    ├── ORIGINAL_57_match_three_gem/
+    └── MODIFIED_57_match_three_gem/
 ```
 
----
+## Recommended Navigation Order
 
-## 📚 Lab Deliverables at a Glance
-
-| Lab | Main Focus | Key Deliverables |
-|---|---|---|
-| **Lab 1** | Requirements & Use Cases | Requirements Table, Requirements Traceability Matrix (RTM), Use-Case Diagrams, Use-Case Flows |
-| **Lab 2** | Agile & Jira Simulation | Kanban, Scrum, User Stories, Tasks, Subtasks, Bug Tracking |
-| **Lab 3** | Architecture & Components | Component Diagram, Written Justification |
-| **Project Documents** | Requirements, Architecture & Testing | SRS, SAD, STP, Test Cases and Traceability Catalogue |
+1. Read the Lab 1 README to understand the problem and requirements.
+2. Continue to Lab 2 for Agile planning and bug tracking.
+3. Review Lab 3 for the architecture and component model.
+4. Read the project-level SRS, SAD, STP, and test-case catalogue for the consolidated specifications and validation approach.
+5. Open Lab 4's README for the separate Match-3 VibeCoding task, then review the PDF and before/after recordings.
 
 ---
-
-## 📌 How to Navigate This Repository
-
-If you want to understand the project from the beginning, follow the labs in order:
-
-1. **Lab 1** — Understand the problem, requirements, actors, use cases, and traceability.
-2. **Lab 2** — See how those requirements were converted into an Agile backlog and sprint workflow.
-3. **Lab 3** — See how the requirements and workflows informed the final component-level architecture.
-4. **Formal Software Engineering Documents** — Review the consolidated requirements, architecture, test plan, and test-case traceability documents.
-
-Each Lab README provides the detailed explanation and links to the corresponding submission artifacts.
