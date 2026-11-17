@@ -1,3 +1,5 @@
+**Commit history:** For Lab 5, see the [original repository](https://github.com/AhanaSrinivas/L5_64_public-transit-fare-calculator). For Labs 6–7, see the [original Lab 6 repository](https://github.com/AhanaSrinivas/L6_L7_64_bowling_alley/tree/main/LAB6).
+
 **Name:** Ahana Srinivas Sivaram  
 **SRN:** PES1UG24CS910  
 **Section:** H
@@ -93,23 +95,23 @@ The Public Transit Fare Calculator lab applies Pylint, Bandit, and Flake8, recor
 
 ## Lab 6 — Code and Branch Coverage
 
-The Bowling Alley submission has separate top-level `LAB6` and `LAB7` folders. Lab 6 measures statement and branch coverage for the assigned application using separate test suites.
+The Bowling Alley submission has separate top-level **Lab 6 — Code and Branch Coverage** and **Lab 7 — Fuzz Testing** folders. Lab 6 measures statement and branch coverage for the assigned application using separate test suites.
 
-**Lab 6 files:** the application, code coverage and branch coverage tests, saved terminal results, and screenshots are in [Lab 6 - Code and Branch Coverage](<LAB6/README.md>).
+**Lab 6 files:** the application, code coverage and branch coverage tests, saved terminal results, and screenshots are in [Lab 6 — Code and Branch Coverage](<Lab 6 — Code and Branch Coverage/README.md>).
 
 The recorded results cover all **35 executable statements (100%)** and all **26 decision outcomes (100%)**. The saved screenshots and reports are included with the submission.
 
-➡️ For setup, coverage commands, and deliverables, see [Lab 6 - Code and Branch Coverage](<LAB6/README.md>).
+➡️ For setup, coverage commands, and deliverables, see [Lab 6 — Code and Branch Coverage](<Lab 6 — Code and Branch Coverage/README.md>).
 
 ## Lab 7 — Fuzz Testing
 
-Lab 7 uses Hypothesis property-based tests to find and fix invalid-input failures in the Bowling Alley player-name, frame, and scoreboard parsing functions. The final processor, tests, screenshots, and report are in [Lab 7 - Fuzz Testing](<LAB7/README.md>).
+Lab 7 uses Hypothesis property-based tests to find and fix invalid-input failures in the Bowling Alley player-name, frame, and scoreboard parsing functions. The final processor, tests, screenshots, and report are in [Lab 7 — Fuzz Testing](<Lab 7 — Fuzz Testing/README.md>).
 
 The fixed `processor.py` and `test_processor.py` cover `format_player_name`, `parse_frame`, and `parse_scoreboard`. The tests check arbitrary and malformed inputs as well as valid examples. Invalid names return an empty string, invalid frames return `(0, 0)`, malformed scoreboard entries are skipped, and valid input keeps its expected behavior. All four Lab 7 tests pass.
 
 The folder also contains `requirements.txt`, `pytest.ini`, the preserved starter files under `original/`, SS1–SS4 screenshots, and the final PDF report with its editable DOCX source.
 
-➡️ For setup, test commands, and report details, see [Lab 7 - Fuzz Testing](<LAB7/README.md>).
+➡️ For setup, test commands, and report details, see [Lab 7 — Fuzz Testing](<Lab 7 — Fuzz Testing/README.md>).
 
 Install the dependencies from the corresponding lab folder with `python -m pip install -r requirements.txt`.
 
@@ -151,8 +153,8 @@ Github Format/
 │   ├── fare_calculator.py
 │   ├── issues.md
 │   └── before/after Pylint, Bandit, and Flake8 reports
-├── LAB6/ (coverage tests, results, screenshots, and README)
-└── LAB7/ (fuzz tests, report, screenshots, and README)
+├── Lab 6 — Code and Branch Coverage/ (coverage tests, results, screenshots, and README)
+└── Lab 7 — Fuzz Testing/ (fuzz tests, report, screenshots, and README)
 ```
 
 ## Recommended Navigation Order

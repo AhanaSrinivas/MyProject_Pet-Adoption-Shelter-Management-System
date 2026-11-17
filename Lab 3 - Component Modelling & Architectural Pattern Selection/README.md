@@ -34,6 +34,16 @@ The lab focuses on:
 
 # 1. 🏗️ Architectural Choice
 
+## Comparison of the Three Architectural Styles
+
+| Style | Fit for this system | Main trade-off |
+|---|---|---|
+| **Layered** | Separates presentation, business logic, and data access, which is straightforward for a system with a small, uniform workload. | Pet search and staff-only functions would share the same application layers and deployment, limiting independent scaling and release of the distinct capabilities in this scenario. |
+| **Client-Server** | Gives applicant and staff clients a central server for shared services and data. | A centralized server is simple to reason about, but it couples the different workflows to one server tier and can constrain independent scaling of the high-demand pet search service. |
+| **Microservices** | Maps pet search, applications, screening, medical records, and foster placement to separately deployable services with explicit APIs. | It supports independent scaling and service boundaries, but adds network, deployment, and data-consistency complexity. |
+
+Microservices is selected because the requirements describe distinct capabilities and a specific performance target for pet search. Its independent scaling and service boundaries better fit those needs, while the additional operational complexity is a trade-off to manage.
+
 ## Microservices Architecture
 
 The system is represented as independently deployable services behind two portals:
@@ -229,7 +239,7 @@ It documents:
 |---|---|
 | `Component Diagram.png` | Final UML component diagram |
 | `Lab3_Written Justification.pdf` | One-page architecture justification |
-| `Lab3_Component_Diagram_BW` | UML component diagram |
+| `Lab3_Component_Diagram_BW.drawio` | Editable UML component diagram |
 | `README.md` | Lab documentation |
 
 ---

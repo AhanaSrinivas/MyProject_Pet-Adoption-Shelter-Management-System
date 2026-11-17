@@ -81,7 +81,7 @@ The seven requirement-level Epics are:
 - **So that:** I can begin the adoption process for my preferred animal
 - **Priority:** High
 - **Parent:** FR-002 — Submit Pet Adoption Application
-- **Story Points:** 3
+- **Story Points:** 5
 
 ## Story 2.2 — Submit Pet Adoption Application
 
@@ -277,7 +277,7 @@ The final Kanban board uses the workflow columns:
 
 **Backlog → Selected for Development → In Progress → Done**
 
-![Final Kanban Board](<images/kanban_final_board.png>)
+The final board is included in the [Kanban evidence PDF](<kanban_Ahana Srinivas Sivaram_PES1UG24CS910.pdf>).
 
 📄 **Full evidence:**  
 [`kanban_Ahana Srinivas Sivaram_PES1UG24CS910.pdf`](<kanban_Ahana Srinivas Sivaram_PES1UG24CS910.pdf>)
@@ -302,7 +302,7 @@ The Scrum submission documents:
 
 Sprint 1 contains **16 planned work items** and a **49 story-point estimate** across the User Stories.
 
-![Sprint 1 Backlog](<images/scrum_sprint_backlog.png>)
+The Sprint 1 backlog and burndown evidence are included in the [Scrum evidence PDF](<scrum_Ahana Srinivas Sivaram_PES1UG24CS910.pdf>).
 
 📄 **Full evidence:**  
 [`scrum_Ahana Srinivas Sivaram_PES1UG24CS910.pdf`](<scrum_Ahana Srinivas Sivaram_PES1UG24CS910.pdf>)
@@ -325,7 +325,7 @@ Seven bugs were documented and related to the corresponding requirements.
 
 The bug-tracking submission documents the backlog, board, bug details, and requirement relationships.
 
-![Bug Tracking Backlog](<images/bug_tracking_backlog.png>)
+The bug-tracking board is included in the [bug-tracking evidence PDF](<bug tracking_Ahana Srinivas Sivaram_PES1UG24CS910.pdf>).
 
 📄 **Full evidence:**  
 [`bug tracking_Ahana Srinivas Sivaram_PES1UG24CS910.pdf`](<bug tracking_Ahana Srinivas Sivaram_PES1UG24CS910.pdf>)
@@ -339,7 +339,7 @@ The bug-tracking submission documents the backlog, board, bug details, and requi
 | `kanban_Ahana Srinivas Sivaram_PES1UG24CS910.pdf` | Kanban backlog, hierarchy, workflow, and final board |
 | `scrum_Ahana Srinivas Sivaram_PES1UG24CS910.pdf` | Scrum backlog, Sprint 1, execution, burndown, and reflection |
 | `bug tracking_Ahana Srinivas Sivaram_PES1UG24CS910.pdf` | Bug backlog, bug board, bug details, and relationships |
-| `images/` | Representative visual evidence embedded in this README |
+| Evidence PDFs | Kanban, Scrum, burndown, and bug-tracking screenshots |
 
 ---
 

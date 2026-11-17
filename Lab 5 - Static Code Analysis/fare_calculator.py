@@ -3,6 +3,7 @@
 import os
 import re
 import shlex
+# B406: this is only the SAX handler base; parsing uses defusedxml.sax.
 from xml.sax.handler import ContentHandler  # nosec B406
 
 import paramiko
@@ -143,6 +144,7 @@ def pushFaresToGate(gate_host, fare_file):
     try:
         client.connect(gate_host, username="depot")
         remote_command = f"install_fares {shlex.quote(fare_file)}"
+        # B601: required fixed command; its path is validated and quoted above.
         client.exec_command(remote_command)  # nosec B601
     finally:
         client.close()

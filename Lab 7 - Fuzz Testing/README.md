@@ -1,5 +1,6 @@
+**Commit history:** See the [original bowling alley repository](https://github.com/AhanaSrinivas/L6_L7_64_bowling_alley).
+
 **Portfolio:** [Labs 1–7](https://github.com/AhanaSrinivas/MyProject_Pet-Adoption-Shelter-Management-System)
-**Commit history:** Please look into [the original Lab 6 repo folder](https://github.com/AhanaSrinivas/L6_L7_64_bowling_alley/tree/main/LAB6).
 
 # Lab 7 Fuzz Testing
 

@@ -1,5 +1,6 @@
+**Commit history:** See the [original bowling alley repository](https://github.com/AhanaSrinivas/L6_L7_64_bowling_alley).
+
 **Portfolio:** [Labs 1–7](https://github.com/AhanaSrinivas/MyProject_Pet-Adoption-Shelter-Management-System)
-**Commit history:** Please look into [the original Lab 6 repo folder](https://github.com/AhanaSrinivas/L6_L7_64_bowling_alley/tree/main/LAB6).
 
 # Lab 6: Code and Branch Coverage Analysis
 
@@ -18,7 +19,7 @@ Measure statement/code coverage and branch coverage for the assigned Bowling All
 - `CodeCoverageTest_910_bowling_alley.py` - test suite for code coverage.
 - `BranchCoverageTest_910_bowling_alley.py` - test suite for branch coverage.
 - `CodeCoverage_Result.txt` and `BranchCoverage_Result.txt` - saved successful terminal output.
-- `CodeCoverage_Screenshot.png` and `BranchCoverage_Screenshot.png` - terminal screenshots to add after running the commands below.
+- `CodeCoverage_Screenshot.png` and `BranchCoverage_Screenshot.png` - terminal evidence of passing code and branch coverage runs.
 
 ## Coverage analysis
 
@@ -40,7 +41,7 @@ python -m coverage run --source=bowling_alley -m pytest -q CodeCoverageTest_910_
 python -m coverage report -m
 ```
 
-Capture the terminal showing the passing tests and the 100% report. Save it in this directory as `CodeCoverage_Screenshot.png`.
+The `CodeCoverage_Screenshot.png` file in this directory shows the passing tests and 100% code coverage report.
 
 Run the branch coverage suite and report:
 
@@ -50,7 +51,7 @@ python -m coverage run --branch --source=bowling_alley -m pytest -q BranchCovera
 python -m coverage report -m
 ```
 
-Capture the terminal showing the passing tests and the 100% branch report. Save it in this directory as `BranchCoverage_Screenshot.png`.
+The `BranchCoverage_Screenshot.png` file in this directory shows the passing tests and 100% branch coverage report.
 
 ## Required commits
 

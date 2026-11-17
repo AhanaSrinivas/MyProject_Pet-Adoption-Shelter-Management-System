@@ -1,5 +1,6 @@
+**Commit history:** See the [original Lab 5 repository](https://github.com/AhanaSrinivas/L5_64_public-transit-fare-calculator).
+
 **Portfolio:** [Labs 1–7](https://github.com/AhanaSrinivas/MyProject_Pet-Adoption-Shelter-Management-System)
-**Commit history:** Please look into [this repo](https://github.com/AhanaSrinivas/L5_64_public-transit-fare-calculator).
 
 **Name:** Ahana Srinivas Sivaram  
 **SRN:** PES1UG24CS910  
@@ -78,8 +79,15 @@ The following issues were addressed:
 | Tool | Before | After |
 |---|---|---|
 | Pylint | 5.80/10 | 10.00/10 |
-| Bandit | 5 reported findings | 0 reported findings |
+| Bandit | 5 findings | 0 active findings; 2 narrowly scoped checks are suppressed with documented rationale |
 | Flake8 | 19 violations | 0 violations |
+
+### Bandit suppression rationale
+
+- **B406 (`ContentHandler`):** `ContentHandler` is imported only as the SAX callback base class. The XML input is parsed with `defusedxml.sax.parseString` in `loadStops`, so the flagged standard-library parser is not used.
+- **B601 (`exec_command`):** Sending the fare-install command to the gate over SSH is required by the exercise. The remote command is fixed to `install_fares`; the file path must exist and match a restricted character allowlist, and it is shell-quoted with `shlex.quote`. SSH also loads trusted system host keys and rejects unknown hosts.
+
+These suppressions are limited to the two lines where Bandit's generic checks do not reflect the surrounding safeguards. They do not establish that arbitrary remote commands or XML parsing are safe.
 
 The updated program was executed successfully. The daily total example returns 150, respecting the configured daily cap.
 
@@ -89,6 +97,7 @@ These results describe the checks performed by the tools; a clean static-analysi
 
 - `fare_calculator.py` — cleaned and updated source code.
 - `issues.md` — documented issues, their types, locations, descriptions, and fixes.
+- `reflection.md` — reflection on the static-analysis exercise.
 - `pylint_report_before.txt` and `pylint_report.txt`
 - `bandit_report_before.txt` and `bandit_report.txt`
 - `flake8_report_before.txt` and `flake8_report.txt`
