@@ -1,3 +1,6 @@
+**Portfolio:** [Labs 1–7](https://github.com/AhanaSrinivas/MyProject_Pet-Adoption-Shelter-Management-System)
+**Commit history:** [See the source repository](https://github.com/AhanaSrinivas/L6_L7_64_bowling_alley)
+
 # L6_L7_64 - Bowling Alley
 
 Lab 7: Fuzzing for Input Validation Bugs

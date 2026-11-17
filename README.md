@@ -82,6 +82,28 @@ Lab 4 files include:
 - [`ORIGINAL_57_match_three_gem/`](<Lab 4 - VibeCoding/ORIGINAL_57_match_three_gem/README.md>) — original source snapshot.
 - [`MODIFIED_57_match_three_gem/`](<Lab 4 - VibeCoding/MODIFIED_57_match_three_gem/README.md>) — updated source snapshot.
 
+## Lab 5 — Static Code Analysis
+
+The Public Transit Fare Calculator lab applies Pylint, Bandit, and Flake8, records the findings, and documents fixes to code quality, security, and fare calculation behavior. The repository includes the final program, before-and-after analysis reports, and issue notes.
+
+➡️ **[Open the Lab 5 README](<Lab 5 - Static Code Analysis/README.md>)** for setup, analysis commands, results, and deliverables.
+
+## Lab 6 — Code and Branch Coverage
+
+The Bowling Alley lab measures statement and branch coverage with separate test suites and saved terminal results. The submission includes the application, tests, reports, screenshots, and run instructions.
+
+➡️ **[Open the Lab 6 README](<Lab 6 - Code and Branch Coverage/LAB6/README.md>)** for the coverage commands and deliverables.
+
+## Lab 7 — Fuzz Testing
+
+The Bowling Alley fuzz-testing lab uses Hypothesis to find and fix invalid-input failures in player-name, frame, and scoreboard parsing. The submission includes the fixed processor, tests, screenshots, and final report.
+
+➡️ **[Open the Lab 7 README](<Lab 6 - Code and Branch Coverage/LAB7/README.md>)** for setup, test commands, and report details.
+
+### Commit history for Labs 5–7
+
+The original commit histories are preserved when these repositories are integrated into this portfolio. The source repositories are available here: [Lab 5](https://github.com/AhanaSrinivas/L5_64_public-transit-fare-calculator) and [Labs 6–7](https://github.com/AhanaSrinivas/L6_L7_64_bowling_alley).
+
 ## Repository Structure
 
 ```text
@@ -104,13 +126,22 @@ Github Format/
 │   ├── Component Diagram.png
 │   ├── Lab3_Written Justification.pdf
 │   └── Lab3_Component_Diagram_BW.drawio
-└── Lab 4 - VibeCoding/
+├── Lab 4 - VibeCoding/
+│   ├── README.md
+│   ├── Prompt chat history.pdf
+│   ├── before.mp4
+│   ├── after.mp4
+│   ├── ORIGINAL_57_match_three_gem/
+│   └── MODIFIED_57_match_three_gem/
+├── Lab 5 - Static Code Analysis/
+│   ├── README.md
+│   ├── fare_calculator.py
+│   ├── issues.md
+│   └── before/after Pylint, Bandit, and Flake8 reports
+└── Lab 6 - Code and Branch Coverage/
     ├── README.md
-    ├── Prompt chat history.pdf
-    ├── before.mp4
-    ├── after.mp4
-    ├── ORIGINAL_57_match_three_gem/
-    └── MODIFIED_57_match_three_gem/
+    ├── LAB6/ (coverage tests, results, screenshots, and README)
+    └── LAB7/ (fuzz tests, report, screenshots, and README)
 ```
 
 ## Recommended Navigation Order
@@ -120,5 +151,7 @@ Github Format/
 3. Review Lab 3 for the architecture and component model.
 4. Read the project-level SRS, SAD, STP, and test-case catalogue for the consolidated specifications and validation approach.
 5. Open Lab 4's README for the separate Match-3 VibeCoding task, then review the PDF and before/after recordings.
+6. Review Lab 5 for static-analysis findings and fixes.
+7. Review Labs 6 and 7 for bowling coverage and fuzz-testing work.
 
 ---

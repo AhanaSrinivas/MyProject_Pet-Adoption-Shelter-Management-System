@@ -1,3 +1,6 @@
+**Portfolio:** [Labs 1–7](https://github.com/AhanaSrinivas/MyProject_Pet-Adoption-Shelter-Management-System)
+**Commit history:** [See the source repository](https://github.com/AhanaSrinivas/L5_64_public-transit-fare-calculator)
+
 **Name:** Ahana Srinivas Sivaram  
 **SRN:** PES1UG24CS910  
 **Section:** H
@@ -86,7 +89,6 @@ These results describe the checks performed by the tools; a clean static-analysi
 
 - `fare_calculator.py` — cleaned and updated source code.
 - `issues.md` — documented issues, their types, locations, descriptions, and fixes.
-- `reflection.md` — reflection on the static-analysis exercise.
 - `pylint_report_before.txt` and `pylint_report.txt`
 - `bandit_report_before.txt` and `bandit_report.txt`
 - `flake8_report_before.txt` and `flake8_report.txt`
