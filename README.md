@@ -90,15 +90,21 @@ The Public Transit Fare Calculator lab applies Pylint, Bandit, and Flake8, recor
 
 ## Lab 6 — Code and Branch Coverage
 
-The Bowling Alley lab measures statement and branch coverage with separate test suites and saved terminal results. The submission includes the application, tests, reports, screenshots, and run instructions.
+The Bowling Alley assignment for Labs 6 and 7 is stored together in the combined lab folder. Lab 6 measures statement and branch coverage for the assigned application using separate test suites.
 
-➡️ **[Open the Lab 6 README](<Lab 6 - Code and Branch Coverage/LAB6/README.md>)** for the coverage commands and deliverables.
+**Lab 6 files:** the application, code coverage and branch coverage tests, saved terminal results, and screenshots are in [`LAB6/`](<Lab 6 - Code and Branch Coverage/LAB6/>).
+
+The recorded results cover all **35 executable statements (100%)** and all **26 decision outcomes (100%)**. The saved screenshots and reports are included with the submission.
+
+➡️ **[Open the Lab 6 README](<Lab 6 - Code and Branch Coverage/LAB6/README.md>)** for setup, coverage commands, and deliverables.
 
 ## Lab 7 — Fuzz Testing
 
-The Bowling Alley fuzz-testing lab uses Hypothesis to find and fix invalid-input failures in player-name, frame, and scoreboard parsing. The submission includes the fixed processor, tests, screenshots, and final report.
+Lab 7 uses Hypothesis to find and fix invalid-input failures in the Bowling Alley player-name, frame, and scoreboard parsing functions. The final processor, property-based tests, screenshots, and report are in [`LAB7/`](<Lab 6 - Code and Branch Coverage/LAB7/>).
 
 ➡️ **[Open the Lab 7 README](<Lab 6 - Code and Branch Coverage/LAB7/README.md>)** for setup, test commands, and report details.
+
+Install the dependencies from the corresponding lab folder with `python -m pip install -r requirements.txt`.
 
 ### Commit history for Labs 5–7
 
