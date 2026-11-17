@@ -28,6 +28,9 @@ This repository contains Labs 1–3 for **Problem Statement #57 — Pet Adoption
 - **Lab 3 — Architecture:** Microservices architecture, UML component diagram, and written justification.
 - **Project specifications and testing:** SRS/RTM, Software Architecture and Design Specification (SAD), Software Test Plan (STP), and a test-case/traceability catalogue.
 - **Lab 4 — VibeCoding:** Original and modified Match-3 game source code, before/after recordings, the lab handout/chat-history export PDF, and run instructions.
+- **Lab 5 — Static Code Analysis:** Public Transit Fare Calculator reviewed with Pylint, Bandit, and Flake8, with findings, fixes, and before/after reports.
+- **Lab 6 — Code and Branch Coverage:** Bowling Alley application, coverage test suites, saved results, and screenshots.
+- **Lab 7 — Fuzz Testing:** Hypothesis tests and fixes for invalid player-name, frame, and scoreboard inputs, with screenshots and the final report.
 
 ## Project 1: Pet Adoption & Shelter Management System
 
@@ -90,19 +93,23 @@ The Public Transit Fare Calculator lab applies Pylint, Bandit, and Flake8, recor
 
 ## Lab 6 — Code and Branch Coverage
 
-The Bowling Alley assignment for Labs 6 and 7 is stored together in the combined lab folder. Lab 6 measures statement and branch coverage for the assigned application using separate test suites.
+The Bowling Alley submission has separate top-level `LAB6` and `LAB7` folders. Lab 6 measures statement and branch coverage for the assigned application using separate test suites.
 
-**Lab 6 files:** the application, code coverage and branch coverage tests, saved terminal results, and screenshots are in [`LAB6/`](<Lab 6 - Code and Branch Coverage/LAB6/>).
+**Lab 6 files:** the application, code coverage and branch coverage tests, saved terminal results, and screenshots are in [`LAB6/`](<LAB6/>).
 
 The recorded results cover all **35 executable statements (100%)** and all **26 decision outcomes (100%)**. The saved screenshots and reports are included with the submission.
 
-➡️ **[Open the Lab 6 README](<Lab 6 - Code and Branch Coverage/LAB6/README.md>)** for setup, coverage commands, and deliverables.
+➡️ **[Open the Lab 6 README](<LAB6/README.md>)** for setup, coverage commands, and deliverables.
 
 ## Lab 7 — Fuzz Testing
 
-Lab 7 uses Hypothesis to find and fix invalid-input failures in the Bowling Alley player-name, frame, and scoreboard parsing functions. The final processor, property-based tests, screenshots, and report are in [`LAB7/`](<Lab 6 - Code and Branch Coverage/LAB7/>).
+Lab 7 uses Hypothesis property-based tests to find and fix invalid-input failures in the Bowling Alley player-name, frame, and scoreboard parsing functions. The final processor, tests, screenshots, and report are in [`LAB7/`](<LAB7/>).
 
-➡️ **[Open the Lab 7 README](<Lab 6 - Code and Branch Coverage/LAB7/README.md>)** for setup, test commands, and report details.
+The fixed `processor.py` and `test_processor.py` cover `format_player_name`, `parse_frame`, and `parse_scoreboard`. The tests check arbitrary and malformed inputs as well as valid examples. Invalid names return an empty string, invalid frames return `(0, 0)`, malformed scoreboard entries are skipped, and valid input keeps its expected behavior. All four Lab 7 tests pass.
+
+The folder also contains `requirements.txt`, `pytest.ini`, the preserved starter files under `original/`, SS1–SS4 screenshots, and the final PDF report with its editable DOCX source.
+
+➡️ **[Open the Lab 7 README](<LAB7/README.md>)** for setup, test commands, and report details.
 
 Install the dependencies from the corresponding lab folder with `python -m pip install -r requirements.txt`.
 
@@ -144,10 +151,9 @@ Github Format/
 │   ├── fare_calculator.py
 │   ├── issues.md
 │   └── before/after Pylint, Bandit, and Flake8 reports
-└── Lab 6 - Code and Branch Coverage/
-    ├── README.md
-    ├── LAB6/ (coverage tests, results, screenshots, and README)
-    └── LAB7/ (fuzz tests, report, screenshots, and README)
+├── Lab 6 - Code and Branch Coverage/ (combined-repository index)
+├── LAB6/ (coverage tests, results, screenshots, and README)
+└── LAB7/ (fuzz tests, report, screenshots, and README)
 ```
 
 ## Recommended Navigation Order

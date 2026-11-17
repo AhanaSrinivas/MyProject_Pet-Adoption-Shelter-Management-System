@@ -1,5 +1,5 @@
 **Portfolio:** [Labs 1–7](https://github.com/AhanaSrinivas/MyProject_Pet-Adoption-Shelter-Management-System)
-**Commit history:** [See the source repository](https://github.com/AhanaSrinivas/L5_64_public-transit-fare-calculator)
+**Commit history:** Please look into [this repo](https://github.com/AhanaSrinivas/L5_64_public-transit-fare-calculator).
 
 **Name:** Ahana Srinivas Sivaram  
 **SRN:** PES1UG24CS910  
